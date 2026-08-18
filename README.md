@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/antonpk1-gibber-mcp-badge.png)](https://mseep.ai/app/antonpk1-gibber-mcp)
+
 # Tiny Cryptography MCP Server
 
 A Model Context Protocol server built with Express.js that provides cryptographic tools including key pair generation, shared secret derivation, and message encryption/decryption.
